@@ -6,6 +6,10 @@
 
 - `engines.node` is now `>=24` (Node 20 is end-of-life and CI only tests Node 24). It only affects tooling that enforces `engines`, the browser runtime is unchanged.
 
+### Maintenance
+
+- Tooling: the library is now type-checked with TypeScript 7 and linted with oxlint (ESLint and `vite-plugin-dts` are gone). Declarations are emitted by `tsc`, and the `.d.cts` files are derived from the `.d.ts` ones by `scripts/emit-cts-types.mjs`. The demo type-check still runs vue-tsc on TypeScript 6. The published declarations declare the same API.
+
 ### Fixed
 
 - `$scrollbar` is now typed as the smooth-scrollbar class, so the documented `this.$scrollbar.get(el)` and `init` typecheck (it was typed as the instance class without statics).
