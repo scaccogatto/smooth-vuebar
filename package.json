@@ -53,7 +53,7 @@
     "@arethetypeswrong/cli": "^0.18.5",
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.5",
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.0.4",
     "@vue/test-utils": "^2.4.11",
     "eslint": "^10.6.0",
@@ -61,10 +61,10 @@
     "publint": "^0.3.25",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.71.2",
-    "vite": "^8.3.4",
+    "vite": "^8.4.1",
     "vite-plugin-dts": "^5.0.3",
     "vitest": "^5.0.4",
-    "vue": "^3.5.44",
+    "vue": "^3.5.47",
     "vue-tsc": "^3.3.13"
   },
   "repository": {
@@ -88,5 +88,13 @@
   "bugs": {
     "url": "https://github.com/scaccogatto/smooth-vuebar/issues"
   },
-  "homepage": "https://scaccogatto.github.io/smooth-vuebar/"
+  "homepage": "https://scaccogatto.github.io/smooth-vuebar/",
+  "overrides": {
+    "js-beautify": {
+      "glob": "^14.0.6",
+      "editorconfig": {
+        "minimatch": "^11.0.8"
+      }
+    }
+  }
 }
